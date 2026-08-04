@@ -1,4 +1,8 @@
-# Better Lyrics for SpotiFLAC
+<p align="center">
+  <img src="logo.svg" alt="Better Lyrics for SpotiFLAC logo" width="128" height="128">
+</p>
+
+<h1 align="center">Better Lyrics for SpotiFLAC</h1>
 
 > Word-by-word synced lyrics for [SpotiFLAC-Mobile](https://github.com/spotiflacapp/SpotiFLAC-Mobile), ported from the [Better Lyrics](https://github.com/better-lyrics/better-lyrics) ecosystem.
 

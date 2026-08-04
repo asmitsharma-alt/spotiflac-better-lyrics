@@ -1,10 +1,11 @@
 {
   "name": "better-lyrics",
   "displayName": "Better Lyrics",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Word-by-word lyrics via Musixmatch richsync, plus Unison (Better Lyrics community) and LRCLib fallbacks",
   "author": "SpotiFLAC community port (based on better-lyrics/better-lyrics, GPL-3.0)",
-  "homepage": "https://github.com/better-lyrics/better-lyrics",
+  "homepage": "https://github.com/asmitsharma-alt/spotiflac-better-lyrics",
+  "icon": "icon.png",
 
   "permissions": {
     "network": [
