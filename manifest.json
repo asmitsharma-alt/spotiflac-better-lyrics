@@ -1,0 +1,57 @@
+{
+  "name": "better-lyrics",
+  "displayName": "Better Lyrics",
+  "version": "1.1.0",
+  "description": "Word-by-word lyrics via Musixmatch richsync, plus Unison (Better Lyrics community) and LRCLib fallbacks",
+  "author": "SpotiFLAC community port (based on better-lyrics/better-lyrics, GPL-3.0)",
+  "homepage": "https://github.com/better-lyrics/better-lyrics",
+
+  "permissions": {
+    "network": [
+      "apic-desktop.musixmatch.com",
+      "unison.boidu.dev",
+      "lrclib.net"
+    ],
+    "storage": true
+  },
+
+  "type": ["lyrics_provider"],
+
+  "settings": [
+    {
+      "key": "useMusixmatch",
+      "label": "Use Musixmatch richsync (word-by-word)",
+      "type": "boolean",
+      "description": "Word-level synced lyrics, tried first",
+      "default": true
+    },
+    {
+      "key": "embedWordTimestamps",
+      "label": "Embed word timestamps (Enhanced LRC)",
+      "type": "boolean",
+      "description": "Adds <mm:ss.xx> word tags to each line so downloaded .lrc files are word-synced. Turn off if the in-app lyrics view shows the tags as text.",
+      "default": true
+    },
+    {
+      "key": "useUnison",
+      "label": "Use Unison (Better Lyrics community)",
+      "type": "boolean",
+      "description": "Community-submitted synced lyrics from unison.boidu.dev",
+      "default": true
+    },
+    {
+      "key": "useLrclib",
+      "label": "Use LRCLib fallback",
+      "type": "boolean",
+      "description": "Fall back to lrclib.net (line-synced) when other sources have nothing",
+      "default": true
+    },
+    {
+      "key": "durationTolerance",
+      "label": "Duration tolerance (seconds)",
+      "type": "number",
+      "description": "Reject matches whose duration differs from the track by more than this",
+      "default": 7
+    }
+  ]
+}
